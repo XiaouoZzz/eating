@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>中大食堂 · 今日好味</title>
+    <link rel="stylesheet" href="https://db.onlinewebfonts.com/c/5ac3fe7c6abd2f62067f266d89671492?family=HelveticaNowDisplay-Medium" />
+    <link rel="stylesheet" href="https://db.onlinewebfonts.com/c/1aa3377e489837a26d019bba501e779d?family=HelveticaNowDisplayW01-Rg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <video id="bg-video" class="bg-video" muted playsinline preload="auto" object-position="70% center">
+      <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260826_041744_63efcd78-bf7d-4039-99e2-2461e8a61903.mp4" type="video/mp4" />
+    </video>
+    <div class="veil"></div>
+
+    <header class="nav">
+      <div class="brand"><span>中大食堂<sup>®</sup></span><span class="asterisk">✳︎</span></div>
+      <nav class="desktop-links" aria-label="主导航">
+        <a href="#menu">浏览菜品</a><span>, </span><a href="#flavors">风味地图</a><span>, </span><a href="#hours">营业时间</a>
+      </nav>
+      <div class="contact-wrap">
+        <a class="contact-link" href="#contact">联系我们</a>
+        <div class="contact-popover" id="contact">
+          <div>微信：XiaouoZzz</div>
+        </div>
+      </div>
+      <button class="menu-toggle" aria-label="打开菜单" aria-expanded="false"><i></i><i></i><i></i></button>
+    </header>
+
+    <div class="mobile-overlay" aria-hidden="true">
+      <a href="#menu">浏览菜品</a><a href="#flavors">风味地图</a><a href="#hours">营业时间</a><a href="#submit-modal" id="mobile-submit">添加菜品评价</a>
+    </div>
+
+    <main class="hero">
+      <section class="hero-content">
+        <p class="intro">Hey there, 欢迎来到中大，<br />今天想吃哪一口校园味道？</p>
+        <p class="typewriter" id="typewriter"><span id="typed"></span><span class="cursor" id="cursor"></span></p>
+        <div class="pills" id="pills">
+          <a class="pill light browse-pill" href="#menu">浏览菜品</a>
+          <button class="pill light" id="open-submit">添加菜品评价</button>
+          <a class="pill guide-pill" href="#flavors">风味地图</a>
+        </div>
+      </section>
+    </main>
+
+    <section class="dish-wall" id="menu">
+      <div class="wall-head"><span>大家的中大味道</span><small id="dish-count">0 条投稿</small></div>
+      <div class="canteen-filters" id="canteen-filters" aria-label="按餐厅浏览菜品"></div>
+      <div class="dish-grid" id="dish-grid"></div>
+    </section>
+
+    <section class="canteen-guide" id="guide">
+      <div class="guide-heading"><p>南校园 · 风味地图</p><h2>服务时间与位置</h2></div>
+      <p class="guide-note">沿着南校园的东线、中线与西线，找到今天的一餐。营业时间请以各食堂现场公示为准。</p>
+      <figure class="original-map" id="flavors"><img src="./assets/south-campus-map-user-provided.jpg" alt="用户提供的中大南校园食堂位置图"><figcaption>南校园食堂位置图 · 数字与下方餐厅卡片对应</figcaption></figure>
+      <div class="guide-grid" id="hours">
+        <article><b>01</b><h3>学一食堂</h3><p>南校园东线</p><strong>早 06:30–11:00 · 午 11:00–13:30<br>晚 17:00–19:00 · 夜 19:30–21:30</strong></article><article><b>02</b><h3>南草坪食堂</h3><p>南校园东线</p><strong>午 11:00–13:00 · 晚 17:00–19:00</strong></article><article><b>03</b><h3>学五食堂</h3><p>南校园中线</p><strong>早 06:30–09:30 · 午 11:00–13:20<br>晚 17:00–19:00</strong></article><article><b>04</b><h3>春晖园食堂</h3><p>南校园中线</p><strong>早 06:30–09:30 · 午 11:00–13:20<br>正厅晚 17:00–19:00 · 东厅一楼晚 17:00–20:30</strong></article><article><b>05</b><h3>松涛园食堂</h3><p>南校园西线</p><strong>早 06:30–09:30 · 午 11:00–13:30<br>晚 17:00–19:00 · 夜 19:00–21:30</strong></article><article><b>06</b><h3>蒲园食堂</h3><p>南校园西线</p><strong>早 06:30–09:30 · 午 11:00–14:00<br>晚 17:00–20:30</strong></article><article><b>07</b><h3>康乐园餐厅</h3><p>南校园</p><strong>早 06:30–09:00 · 午 11:00–13:00<br>晚 17:00–19:00</strong></article><article><b>08</b><h3>中大学人馆</h3><p>中大凯丰酒店</p><strong>午 11:00–14:30 · 晚 17:30–21:30</strong></article>
+      </div>
+      <div class="map-panel"><span>MAP</span><p>南校园食堂分布：东线 / 中线 / 西线</p></div>
+    </section>
+
+    <div class="submit-modal" id="submit-modal" aria-hidden="true">
+      <div class="submit-card">
+        <button class="close-submit" id="close-submit" aria-label="关闭">×</button>
+        <h2>添加一道中大味道</h2>
+        <p class="form-note">带 * 为必填；图片支持 JPG、PNG、WEBP，大小不超过 5MB。</p>
+        <form id="dish-form">
+          <label>饭堂 *<select name="canteen" required><option value="">请选择饭堂</option><option>松涛园食堂</option><option>春晖园食堂</option><option>学一食堂</option><option>学五食堂</option><option>南草坪食堂</option><option>中大学人馆</option><option>蒲园食堂</option><option>康乐园餐厅</option></select></text>
+          <label>楼层（选填）<select name="floor"><option value="">不填写</option><option>1楼</option><option>2楼</option><option>3楼</option><option>4楼</option><option>5楼</option></select></label>
+          <label>店名（如果有）<input name="shop" maxlength="40" placeholder="例如：潮汕粿条" /></text>
+          <label>菜品名称 *<input name="dish" required maxlength="40" placeholder="例如：烧鹅饭" /></text>
+          <label>价格（元，选填）<input name="price" type="number" min="0" max="999" step="0.01" placeholder="例如：12.5" /></label>
+          <label>美味程度 *<select name="rating" required><option value="">请选择评分</option><option value="5">★★★★★ · 5.0</option><option value="4.5">★★★★½ · 4.5</option><option value="4">★★★★ · 4.0</option><option value="3.5">★★★½ · 3.5</option><option value="3">★★★ · 3.0</option><option value="2.5">★★½ · 2.5</option><option value="2">★★ · 2.0</option><option value="1.5">★½ · 1.5</option><option value="1">★ · 1.0</option><option value="0.5">½ · 0.5</option></select></label>
+          <label>个人评价（选填）<textarea name="review" maxlength="240" placeholder="说说味道、分量或性价比吧"></textarea></label>
+          <label>菜品图片（选填）<input name="image" id="image-input" type="file" accept="image/jpeg,image/png,image/webp" /></label>
+          <div class="image-preview" id="image-preview">选择图片后将在此预览</div>
+          <p class="form-error" id="form-error"></p><button class="submit-btn" type="submit">发布评价</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="ticker" aria-hidden="true">烟火中大 · 一日三餐 · 好好吃饭 · 烟火中大 · 一日三餐 · 好好吃饭 · </div>
+    <script src="./supabase-config.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
